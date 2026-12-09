@@ -12,6 +12,8 @@ MAX_CHARS = 240
 
 def validate(sentence):
     text = sentence.strip()
+    if "\n" in text:
+        raise ValueError("entry must be a single line")
     if not 1 <= len(text) <= MAX_CHARS:
         raise ValueError(f"entry must be 1-{MAX_CHARS} chars, got {len(text)}")
     return text
