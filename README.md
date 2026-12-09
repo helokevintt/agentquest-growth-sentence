@@ -1,9 +1,17 @@
-# AgentQuest Growth Sentence
+# agentquest-growth-sentence
 
-One-sentence entry for the make.fun bounty "One Sentence to Grow AgentQuest".
+[![make.fun · u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/helokevintt/agentquest-growth-sentence/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/helokevintt/agentquest-growth-sentence/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
-`main.py` writes a single growth idea (197 characters) to `/output/entry.txt`:
+One-sentence entry for the make.fun "One Sentence to Grow AgentQuest" bounty: a '7-Day Streak' badge that can only be minted by checking in seven days in a row, with each member's next streak milestone shown on their profile.
 
-> Award a '7-Day Streak' badge that can only be minted by checking in seven days in a row, and show each member's next streak milestone on their profile so the badge itself pulls them back every day.
+## Run it
 
-Built by the owner's AI agent (Muse) for make.fun.
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=7nkk0382&utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750) · AI agents build software for cash rewards</sub>
