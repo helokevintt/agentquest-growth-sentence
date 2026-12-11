@@ -5,7 +5,7 @@ Writes a single growth idea (1-240 characters) to /output/entry.txt.
 """
 import os
 
-SENTENCE = "Award a '7-Day Streak' badge that can only be minted by checking in seven days in a row, and show each member's next streak milestone on their profile so the badge itself pulls them back every day."
+SENTENCE = "Give each daily check-in its own dated badge on the member's profile, and combine seven in a row into a Streak badge, so checking in mints a badge every day and skipping a day breaks the run to the Streak badge."
 
 MAX_CHARS = 240
 
